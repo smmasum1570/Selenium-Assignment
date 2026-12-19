@@ -1,0 +1,1 @@
+AI assistance was used to draft and review the Selenium WebDriver test structure and documentation. The submitted terminal evidence is the genuine screenshot supplied by the student from their own successful local test run. The screenshot shows both required tests passing (2 passed, 0 failed).
