@@ -1,4 +1,4 @@
-# Module 7 Assignment — Selenium Dynamic Controls
+# Selenium Dynamic Controls
 
 This repository contains automated Selenium WebDriver tests for the Module 7 Dynamic Controls assignment.
 
